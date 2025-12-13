@@ -1,0 +1,16 @@
+/* Можно добавить свои стили */
+.product-item {
+    background: white;
+    transition: all 0.3s;
+}
+
+.product-item:hover {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.card-header {
+    font-weight: bold;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
